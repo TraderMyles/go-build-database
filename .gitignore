@@ -1,0 +1,11 @@
+# Local database files
+data/
+*.wal
+*.snapshot
+*.tmp
+
+# Go build binaries
+*.exe
+bin/
+/server
+/seed
